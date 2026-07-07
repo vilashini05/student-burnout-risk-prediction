@@ -22,12 +22,17 @@ from sklearn.metrics import (
 # LOAD DATASET
 # ==================================================
 df = pd.read_csv(
-    "ai_student_impact_dataset (1).csv"
+    "ai_student_impact_dataset (1).csv",
+    low_memory=False
 )
 
 print("\nDataset Loaded Successfully")
 print("Dataset Shape:", df.shape)
 
+
+df = df.dropna(subset=["Burnout_Risk_Level"])
+
+print(df["Burnout_Risk_Level"].isnull().sum())
 # ==================================================
 # INPUT AND OUTPUT
 # ==================================================
@@ -191,18 +196,13 @@ print(
         y_pred
     )
 )
-
-# ==================================================
 # CONFUSION MATRIX
-# ==================================================
 cm = confusion_matrix(
     y_test,
     y_pred
 )
-
 print("\nConfusion Matrix:")
 print(cm)
-
 # ==================================================
 # CONFUSION MATRIX VISUALIZATION
 # ==================================================

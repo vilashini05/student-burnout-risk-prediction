@@ -92,7 +92,7 @@ for col in df.columns:
 
         print("Categorical Column")
 
-        print(df[col].value_counts())
+        print(df[col].value_counts(dropna=False))
 
         plt.figure(figsize=(6,4))
         df[col].value_counts().plot(kind='bar')

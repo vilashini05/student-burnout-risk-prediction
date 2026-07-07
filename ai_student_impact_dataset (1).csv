@@ -489,7 +489,7 @@ Student_ID,Major_Category,Year_of_Study,Pre_Semester_GPA,Weekly_GenAI_Hours,Prim
 100488,STEM,Sophomore,3.084,0.3,Copywriting/Drafting,Advanced,5,False,3.16,2,Strict_Ban,3,2.995,63.43,Medium
 100489,Medical,Freshman,3.336,25.56,Summarizing_Reading,Advanced,4,False,16.86,5,Allowed_With_Citation,5,3.518,53.11,High
 100490,Medical,Senior,2.732,7.58,Copywriting/Drafting,Intermediate,2,True,12.44,4,Strict_Ban,5,3.05,74.62,Medium
-100491,Humanities,Freshman,3.468,1.1,Summarizing_Reading,Beginner,1,False,18.14,2,Strict_Ban,3,3.987,71.58,Low
+100491,Humanities,Freshmanh3.468,1.1,Summarizing_Reading,Beginner,1,False,18.14,2,Strict_Ban,3,3.987,71.58,Low
 100492,Business,Freshman,3.685,14.92,Debugging/Troubleshooting,Beginner,2,False,1.28,6,Strict_Ban,4,3.699,50.71,High
 100493,STEM,Sophomore,2.988,31.2,Direct_Answer_Generation,Intermediate,3,True,4.52,8,Allowed_With_Citation,6,2.539,38.81,High
 100494,STEM,Senior,3.647,10.68,Debugging/Troubleshooting,Beginner,3,False,10.0,1,Allowed_With_Citation,6,3.713,88.14,Medium
